@@ -1,0 +1,37 @@
+# ninja log v5
+0	74	7877817040000000	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/main.xcl	cc6c96136fb26e27
+79	102	7877817044633223	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/main.pbi	b3f22aa558754ff6
+105	118	7877817044884509	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbd	d9c26a67ca8b00e3
+121	282	7877817046384079	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbw	f75a87e2448a9ab6
+8	109	7877819190000000	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer.xcl	215a9bc37705b551
+13	116	7877819190000000	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/adc.xcl	e8feaeb5856f5ba9
+6	130	7877819190000000	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/lcd.xcl	f3df5ebdacc67438
+0	146	7877819190000000	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/systick.xcl	172c6afc86d731c7
+114	168	7877819196372899	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer.pbi	c05458eae612556
+3	178	7877819190000000	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/main.xcl	94454c141f2dbfe3
+135	194	7877819196647114	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/lcd.pbi	89c1da8eca2320ac
+127	205	7877819196764797	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/adc.pbi	a404de44a5e1d65f
+11	208	7877819190000000	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/dio.xcl	4b86fcafb622e9e5
+183	216	7877819196804897	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/main.pbi	b3f22aa558754ff6
+219	228	7877819196979166	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part1.pbi	70037bf55d6619
+151	231	7877819196979166	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/systick.pbi	ccdcacdf7c232d62
+234	262	7877819197358058	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part2.pbi	7a897a3aa54eb5e4
+213	283	7877819197539989	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/dio.pbi	18f9de00d4284b23
+285	322	7877819197941592	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part0.pbi	5985a87e7af9785f
+326	363	7877819198260252	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbd	33622d70e570c5b6
+368	855	7877819203037504	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbw	f75a87e2448a9ab6
+1	65	7877819254307769	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/main.pbi	b3f22aa558754ff6
+68	102	7877819254629053	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part1.pbi	70037bf55d6619
+106	157	7877819255263941	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbd	33622d70e570c5b6
+162	671	7877819260151776	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbw	f75a87e2448a9ab6
+28	67	7878589390511237	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part2.pbi	4f136a6e3c60c54d
+34	74	7878589390667707	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer.pbi	c05458eae612556
+31	80	7878589390667707	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part0.pbi	1a65f96ace5c1e0a
+77	110	7878589390986173	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part1.pbi	ea844f7b38088e7f
+114	161	7878589391459206	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbd	33622d70e570c5b6
+166	647	7878589396170858	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbw	f75a87e2448a9ab6
+15	57	7878822731489020	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part1.pbi	70037bf55d6619
+18	62	7878822731489020	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part2.pbi	7a897a3aa54eb5e4
+13	69	7878822731645565	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc_part0.pbi	5985a87e7af9785f
+73	123	7878822732119905	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbd	33622d70e570c5b6
+129	658	7878822737287523	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/BrowseInfo/potentiometer adc.pbw	f75a87e2448a9ab6

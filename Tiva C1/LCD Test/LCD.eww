@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspace>
+    <project>
+        <path>$WS_DIR$\..\..\Tiva C2\Buzzer\buzzer.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\..\..\Tiva C2\Control_ECU\Control_ECU.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\..\HMI_ECU\HMI_ECU.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\..\Keypad\keypad.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\LCD.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\..\..\Tiva C2\Motor\Motor.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\..\Potentiometer ADC\potentiometer adc.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\..\RGB\rgb.ewp</path>
+    </project>
+    <batchBuild />
+</workspace>

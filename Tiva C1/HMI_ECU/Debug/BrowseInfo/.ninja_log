@@ -1,0 +1,26 @@
+# ninja log v5
+2	113	7880259492860766	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/APP/main.pbi	d2d00e79a73a3763
+1	84	7878045950000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/main.xcl	f951ad16b47a4b45
+0	30	7878049115398609	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/main.pbi	412dedf6bf5147f9
+9	133	7878052470000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/dio.xcl	a01c01aec0fd4ce5
+500	1246	7880259503626618	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HMI_ECU.pbw	a3a96d1673ee9629
+316	435	7880259496203361	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HMI_ECU.pbd	1943111695cfcce5
+1	108	7878052470000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/systick.xcl	20e993a7cdf4397a
+0	79	7878051190000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/APP/main.xcl	154d246fd21cd495
+15	166	7878052470000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/adc.xcl	2a11246ec8468e18
+114	178	7878052471294755	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/systick.pbi	87eeff715abe758b
+12	196	7878052470000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/uart.xcl	156bf75af13d992
+139	205	7878052471509465	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/dio.pbi	3dde902052380676
+172	236	7878052471866125	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/adc.pbi	e0c8af0d6a2580a2
+3	57	7878722304601612	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/MCAL/uart.pbi	2f2c49c7e5fafba2
+202	231	7878053368596095	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HMI_ECU_part1.pbi	db4230b067f56e4e
+61	112	7878722305259052	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HMI_ECU_part2.pbi	cb1fbc799fcbad2
+156	239	7880259494231070	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HMI_ECU_part0.pbi	e357d521b36d56d
+16	109	7878053360000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/keypad.xcl	6614af383f193915
+1	119	7878053360000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/potentiometer.xcl	e98e1df39caa9adc
+10	135	7878053360000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/lcd.xcl	8fda7c418cf01deb
+116	147	7878053367642205	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/keypad.pbi	df6e60fbfa9aedbb
+126	157	7878053367795919	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/potentiometer.pbi	23d851ec79957a05
+13	164	7878053360000000	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/rgb.xcl	b3150632a551493b
+1	29	7878719874371785	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/lcd.pbi	8dfb27286cae5725
+170	199	7878053368117248	D:/Embedded System/Project Embedded/Tiva C1/HMI_ECU/Debug/BrowseInfo/HAL/rgb.pbi	2915a2b46d3f90ab

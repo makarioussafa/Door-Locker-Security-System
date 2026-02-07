@@ -1,0 +1,21 @@
+# ninja log v5
+7	258	7877159712908232	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/systick.o	d4b6c4a75056e3e7
+11	287	7877159713228046	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/motor.o	f648e5edf5d330b6
+4	305	7877159713330942	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/main.o	8bd618e8ec092864
+1	310	7877159713330942	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/dio.o	3a2dcd03bd302958
+314	390	7877159714295948	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Exe/Motor.out	26c322a582dea54
+4	170	7877162737131824	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/motor.o	fe5f594322ce75d
+0	186	7877162737250305	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/systick.o	d1e3aa3a0048a5b2
+8	227	7877162737674840	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/main.o	a067368abf9c0b8b
+12	272	7877162738131188	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/dio.o	18b04329c834600
+276	318	7877162738630542	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Exe/Motor.out	bbdde62ead45a0ea
+6	295	7877664233907858	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/main.o	a067368abf9c0b8b
+301	468	7877664235648922	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Exe/Motor.out	bbdde62ead45a0ea
+1	156	7878703499092678	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/motor.o	fe5f594322ce75d
+163	231	7878703499870612	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Exe/Motor.out	bbdde62ead45a0ea
+1	122	7878706957166840	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/motor.o	fe5f594322ce75d
+126	162	7878706957587151	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Exe/Motor.out	bbdde62ead45a0ea
+1	128	7878711100370543	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/motor.o	fe5f594322ce75d
+132	168	7878711100871203	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Exe/Motor.out	bbdde62ead45a0ea
+1	125	7878716989751869	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Obj/motor.o	fe5f594322ce75d
+131	167	7878716990186522	D:/Embedded System/Project Embedded/Tiva C2/Motor/Debug/Exe/Motor.out	bbdde62ead45a0ea

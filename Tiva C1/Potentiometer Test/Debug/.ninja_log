@@ -1,0 +1,11 @@
+# ninja log v5
+5	209	7877819249870169	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/lcd.o	b431acf671c047c0
+12	248	7877819250183500	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/potentiometer.o	7adc78aa5fe991a9
+1	272	7877819250408876	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/dio.o	d1cc5b661fcb2c25
+9	277	7877819250500115	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/systick.o	17e112aa97a24736
+16	310	7877819250816434	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/main.o	e85d78a7aed2e60b
+23	339	7877819251132729	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/adc.o	f65fdebf3eb519e
+344	402	7877819251764865	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Exe/potentiometer adc.out	8b6736544739be02
+5	126	7878822781312035	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/potentiometer.o	7adc78aa5fe991a9
+1	192	7878822781873007	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Obj/adc.o	f65fdebf3eb519e
+198	273	7878822782745436	D:/Embedded System/Project Embedded/Tiva C1/Potentiometer ADC/Debug/Exe/potentiometer adc.out	8b6736544739be02

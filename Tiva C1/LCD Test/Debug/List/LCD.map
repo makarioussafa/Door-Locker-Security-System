@@ -1,0 +1,240 @@
+###############################################################################
+#
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  19/Dec/2025  23:12:33
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        D:\Embedded System\Project Embedded\Tiva C1\LCD\Debug\Exe\LCD.out
+#    Map file     =
+#        D:\Embedded System\Project Embedded\Tiva C1\LCD\Debug\List\LCD.map
+#    Command line =
+#        -f "D:\Embedded System\Project Embedded\Tiva
+#        C1\LCD\Debug\Exe\LCD.out.rsp" ("D:\Embedded System\Project
+#        Embedded\Tiva C1\LCD\Debug\Obj\adc.o" "D:\Embedded System\Project
+#        Embedded\Tiva C1\LCD\Debug\Obj\dio.o" "D:\Embedded System\Project
+#        Embedded\Tiva C1\LCD\Debug\Obj\keypad.o" "D:\Embedded System\Project
+#        Embedded\Tiva C1\LCD\Debug\Obj\lcd.o" "D:\Embedded System\Project
+#        Embedded\Tiva C1\LCD\Debug\Obj\main.o" "D:\Embedded System\Project
+#        Embedded\Tiva C1\LCD\Debug\Obj\potentiometer.o" "D:\Embedded
+#        System\Project Embedded\Tiva C1\LCD\Debug\Obj\systick.o"
+#        --no_out_extension -o "D:\Embedded System\Project Embedded\Tiva
+#        C1\LCD\Debug\Exe\LCD.out" --redirect _Printf=_PrintfFullNoMb
+#        --redirect _Scanf=_ScanfFullNoMb --map "D:\Embedded System\Project
+#        Embedded\Tiva C1\LCD\Debug\List\LCD.map" --config "C:\Program
+#        Files\IAR Systems\Embedded Workbench
+#        9.0\arm\config\linker\TexasInstruments\TM4C123GH6.icf" --semihosting
+#        --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x3'ffff] { ro };
+define block CSTACK with size = 4K, alignment = 8 { };
+define block HEAP with size = 8K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'7fff] {
+          rw, block CSTACK, block HEAP };
+
+  Section          Kind         Address    Size  Object
+  -------          ----         -------    ----  ------
+"A0":                                      0x40
+  .intvec          ro code          0x0    0x40  vector_table_M.o [4]
+                                 - 0x40    0x40
+
+"P1":                                     0xa50
+  .text            ro code         0x40   0x4e4  dio.o [1]
+  .text            ro code        0x524   0x1d2  lcd.o [1]
+  .text            ro code        0x6f6     0x2  vectortrap_M.o [4]
+  .text            ro code        0x6f8    0x60  systick.o [1]
+  .text            ro code        0x758   0x124  keypad.o [1]
+  .text            ro code        0x87c    0xec  main.o [1]
+  .text            ro code        0x968    0x38  zero_init3.o [4]
+  .text            ro code        0x9a0    0x28  data_init.o [4]
+  .text            ro code        0x9c8    0x22  fpinit_M.o [3]
+  .iar.init_table  const          0x9ec    0x10  - Linker created -
+  .text            ro code        0x9fc    0x1e  cmain.o [4]
+  .text            ro code        0xa1a     0x4  low_level_init.o [2]
+  .text            ro code        0xa1e     0x4  exit.o [2]
+  .text            ro code        0xa24     0xa  cexit.o [4]
+  .text            ro code        0xa30    0x14  exit.o [5]
+  .text            ro code        0xa44    0x1c  cstartup_M.o [4]
+  .rodata          const          0xa60    0x10  keypad.o [1]
+  .rodata          const          0xa70    0x10  main.o [1]
+  .rodata          const          0xa80     0x4  keypad.o [1]
+  .rodata          const          0xa84     0x4  keypad.o [1]
+  .rodata          const          0xa88     0x4  keypad.o [1]
+  .rodata          const          0xa8c     0x4  keypad.o [1]
+  .rodata          const          0xa90     0x0  zero_init3.o [4]
+                                - 0xa90   0xa50
+
+"P2", part 1 of 2:                          0x4
+  .bss             zero     0x2000'0000     0x1  systick.o [1]
+                          - 0x2000'0001     0x1
+
+"P2", part 2 of 2:                       0x1000
+  CSTACK                    0x2000'0008  0x1000  <Block>
+    CSTACK         uninit   0x2000'0008  0x1000  <Block tail>
+                          - 0x2000'1008  0x1000
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+        0xa90     0x3'ffff  0x3'f570
+  0x2000'0004  0x2000'0007       0x4
+  0x2000'1008  0x2000'7fff    0x6ff8
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x1:
+          0x2000'0000   0x1
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+D:\Embedded System\Project Embedded\Tiva C1\LCD\Debug\Obj: [1]
+    dio.o               1'252
+    keypad.o              292       32
+    lcd.o                 466
+    main.o                236       16
+    systick.o              96                 1
+    -------------------------------------------
+    Total:              2'342       48        1
+
+dl7M_tln.a: [2]
+    exit.o                  4
+    low_level_init.o        4
+    -------------------------------------------
+    Total:                  8
+
+m7M_tls.a: [3]
+    fpinit_M.o             34
+    -------------------------------------------
+    Total:                 34
+
+rt7M_tl.a: [4]
+    cexit.o                10
+    cmain.o                30
+    cstartup_M.o           28
+    data_init.o            40
+    vector_table_M.o       64
+    vectortrap_M.o          2
+    zero_init3.o           56
+    -------------------------------------------
+    Total:                230
+
+shb_l.a: [5]
+    exit.o                 20
+    -------------------------------------------
+    Total:                 20
+
+    Gaps                    4        2
+    Linker created                  16    4'096
+-----------------------------------------------
+    Grand Total:        2'638       66    4'097
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base         0x9ec          --   Gb  - Linker created -
+.iar.init_table$$Limit        0x9fc          --   Gb  - Linker created -
+?main                         0x9fd         Code  Gb  cmain.o [4]
+BusFault_Handler              0x6f7         Code  Wk  vectortrap_M.o [4]
+CSTACK$$Base            0x2000'0008          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'1008          --   Gb  - Linker created -
+DIO_Init                       0x41  0x29e  Code  Gb  dio.o [1]
+DIO_ReadPin                   0x387   0x48  Code  Gb  dio.o [1]
+DIO_SetPUR                    0x3cf   0x9c  Code  Gb  dio.o [1]
+DIO_WritePin                  0x2df   0xa8  Code  Gb  dio.o [1]
+DebugMon_Handler              0x6f7         Code  Wk  vectortrap_M.o [4]
+DelayMs                       0x725   0x22  Code  Gb  systick.o [1]
+HardFault_Handler             0x6f7         Code  Wk  vectortrap_M.o [4]
+Keypad_Getkey                 0x7c9   0x9e  Code  Gb  keypad.o [1]
+Keypad_Init                   0x759   0x70  Code  Gb  keypad.o [1]
+LCD_Clear                     0x69b   0x10  Code  Gb  lcd.o [1]
+LCD_EnablePulse               0x525   0x24  Code  Lc  lcd.o [1]
+LCD_Init                      0x589   0xaa  Code  Gb  lcd.o [1]
+LCD_Send4Bits                 0x549   0x40  Code  Lc  lcd.o [1]
+LCD_SendCommand               0x633   0x3e  Code  Gb  lcd.o [1]
+LCD_SendData                  0x671   0x2a  Code  Gb  lcd.o [1]
+LCD_SetCursor                 0x6ab   0x2c  Code  Gb  lcd.o [1]
+LCD_WriteChar                 0x6ed    0xa  Code  Gb  lcd.o [1]
+LCD_WriteString               0x6d7   0x16  Code  Gb  lcd.o [1]
+MemManage_Handler             0x6f7         Code  Wk  vectortrap_M.o [4]
+NMI_Handler                   0x6f7         Code  Wk  vectortrap_M.o [4]
+PendSV_Handler                0x6f7         Code  Wk  vectortrap_M.o [4]
+Region$$Table$$Base           0x9ec          --   Gb  - Linker created -
+Region$$Table$$Limit          0x9fc          --   Gb  - Linker created -
+SVC_Handler                   0x6f7         Code  Wk  vectortrap_M.o [4]
+SysTick_Handler               0x6f7         Code  Wk  vectortrap_M.o [4]
+SysTick_Init                  0x6f9   0x2c  Code  Gb  systick.o [1]
+UsageFault_Handler            0x6f7         Code  Wk  vectortrap_M.o [4]
+__cmain                       0x9fd         Code  Gb  cmain.o [4]
+__exit                        0xa31   0x14  Code  Gb  exit.o [5]
+__iar_data_init3              0x9a1   0x28  Code  Gb  data_init.o [4]
+__iar_init_vfp                0x9c9         Code  Gb  fpinit_M.o [3]
+__iar_program_start           0xa45         Code  Gb  cstartup_M.o [4]
+__iar_zero_init3              0x969   0x38  Code  Gb  zero_init3.o [4]
+__low_level_init              0xa1b    0x4  Code  Gb  low_level_init.o [2]
+__vector_table                  0x0         Data  Gb  vector_table_M.o [4]
+_call_main                    0xa09         Code  Gb  cmain.o [4]
+_exit                         0xa25         Code  Gb  cexit.o [4]
+exit                          0xa1f    0x4  Code  Gb  exit.o [2]
+interruptMode           0x2000'0000    0x1  Data  Lc  systick.o [1]
+keypad_codes                  0xa60   0x10  Data  Gb  keypad.o [1]
+main                          0x87d   0xec  Code  Gb  main.o [1]
+
+
+[1] = D:\Embedded System\Project Embedded\Tiva C1\LCD\Debug\Obj
+[2] = dl7M_tln.a
+[3] = m7M_tls.a
+[4] = rt7M_tl.a
+[5] = shb_l.a
+
+  2'638 bytes of readonly  code memory
+     66 bytes of readonly  data memory
+  4'097 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

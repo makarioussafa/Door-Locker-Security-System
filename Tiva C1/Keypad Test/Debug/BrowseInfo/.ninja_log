@@ -1,0 +1,26 @@
+# ninja log v5
+0	69	7877812500000000	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/main.xcl	8e8251800c8eb52d
+73	97	7877812508737482	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/main.pbi	12ebf750d77d9f98
+100	112	7877812508943303	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbd	43f5deaa9629070c
+115	285	7877812510491249	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbw	7b906c9a28f378d0
+0	24	7877814271100632	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/main.pbi	12ebf750d77d9f98
+27	36	7877814271261745	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbd	43f5deaa9629070c
+38	216	7877814273003820	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbw	7b906c9a28f378d0
+4	113	7877814440000000	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.xcl	d10c663cc607ccac
+1	122	7877814440000000	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/dio.xcl	3a015bc828d042a1
+1	32	7877814499566736	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/main.pbi	12ebf750d77d9f98
+5	35	7877814499566736	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbi	9017cbdd45566df1
+3	63	7877814499905630	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/dio.pbi	6e0f459ed8498a66
+66	94	7877814500201833	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbd	bb3c400b9cba4c66
+98	602	7877814504815853	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbw	7b906c9a28f378d0
+4	88	7877815050000000	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.xcl	6c19c4d00b4f3aa2
+7	96	7877815050000000	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/dio.xcl	4cd709892b1a0be2
+1	106	7877815050000000	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/main.xcl	a218e07d18e5b7a5
+93	123	7877815054655637	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbi	9017cbdd45566df1
+111	139	7877815054751816	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/main.pbi	12ebf750d77d9f98
+101	167	7877815055118646	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/dio.pbi	6e0f459ed8498a66
+171	199	7877815055411990	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbd	bb3c400b9cba4c66
+204	686	7877815060063752	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbw	7b906c9a28f378d0
+12	99	7878588114607229	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/main.pbi	12ebf750d77d9f98
+102	167	7878588115232396	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbd	c9b2e316a6cbcf97
+171	865	7878588122054927	D:/Embedded System/Project Embedded/Tiva C1/Keypad/Debug/BrowseInfo/keypad.pbw	7b906c9a28f378d0

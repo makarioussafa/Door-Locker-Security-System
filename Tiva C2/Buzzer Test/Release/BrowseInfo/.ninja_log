@@ -1,0 +1,11 @@
+# ninja log v5
+37	128	7878624640000000	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/main.xcl	deb31a1ec611c8bd
+34	160	7878624640000000	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/buzzer.xcl	49d4976376763daf
+40	168	7878624640000000	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/systick.xcl	57eba7d7a1b861cd
+1	174	7878624640000000	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/dio.xcl	767113ba407dbecb
+166	196	7878624647862687	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/buzzer.pbi	90aa595c0c8638a1
+133	226	7878624648144146	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/main.pbi	f5685f35d95bbd91
+172	242	7878624648281260	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/systick.pbi	a0112e8c2428c0ef
+178	249	7878624648355012	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/dio.pbi	53f69e07776a34ac
+252	329	7878624649168827	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/buzzer.pbd	79e3a140835d5aa4
+334	969	7878624655326342	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Release/BrowseInfo/buzzer.pbw	1971cc1b69d4c07d

@@ -1,0 +1,21 @@
+# ninja log v5
+0	212	7877219911380397	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/buzzer.o	caa7db8383c3e4d1
+13	233	7877219911453935	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/systick.o	741c25c506db8cc8
+10	294	7877219912247422	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/dio.o	a188b6438d917ff5
+1	77	7877220081187154	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/main.o	fae55f95cb574dc2
+81	139	7877220081875225	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Exe/buzzer.out	60f247fd4eaba7a8
+12	73	7877222399935874	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/buzzer.o	65920f74eb4daea
+9	107	7877222400257376	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/main.o	5f4db3ccb1a4c02d
+5	118	7877222400262417	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/systick.o	202372b848081c86
+0	132	7877222400517011	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/dio.o	b29eaf09f58c02ff
+137	179	7877222401049613	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Exe/buzzer.out	34329e4038c3b80a
+1	149	7877222989172338	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/main.o	5f4db3ccb1a4c02d
+153	184	7877222989645806	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Exe/buzzer.out	34329e4038c3b80a
+1	80	7877223847644518	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/main.o	5f4db3ccb1a4c02d
+84	117	7877223848136155	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Exe/buzzer.out	34329e4038c3b80a
+1	77	7877224376492879	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/main.o	5f4db3ccb1a4c02d
+81	110	7877224376972913	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Exe/buzzer.out	34329e4038c3b80a
+1	84	7877225326477790	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/main.o	5f4db3ccb1a4c02d
+88	119	7877225326854519	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Exe/buzzer.out	34329e4038c3b80a
+0	298	7878623209212153	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Obj/main.o	5f4db3ccb1a4c02d
+1	205	7878623218814239	D:/Embedded System/Project Embedded/Tiva C2/Buzzer/Debug/Exe/buzzer.out	34329e4038c3b80a

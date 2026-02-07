@@ -1,0 +1,314 @@
+###############################################################################
+#
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  21/Dec/2025  15:36:54
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\Exe\Control_ECU.out
+#    Map file     =
+#        D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\List\Control_ECU.map
+#    Command line =
+#        -f "D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\Exe\Control_ECU.out.rsp" ("D:\Embedded
+#        System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\MCAL\adc.o"
+#        "D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\Obj\HAL\buzzer.o" "D:\Embedded System\Project
+#        Embedded\Tiva C2\Control_ECU\Debug\Obj\MCAL\dio.o" "D:\Embedded
+#        System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\MCAL\eeprom.o"
+#        "D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\Obj\APP\main.o" "D:\Embedded System\Project
+#        Embedded\Tiva C2\Control_ECU\Debug\Obj\HAL\motor.o" "D:\Embedded
+#        System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\Obj\HAL\potentiometer.o" "D:\Embedded
+#        System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\MCAL\systick.o"
+#        "D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\Obj\MCAL\uart.o" --no_out_extension -o
+#        "D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\Exe\Control_ECU.out" --redirect
+#        _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb --map
+#        "D:\Embedded System\Project Embedded\Tiva
+#        C2\Control_ECU\Debug\List\Control_ECU.map" --config "C:\Program
+#        Files\IAR Systems\Embedded Workbench
+#        9.0\arm\config\linker\TexasInstruments\TM4C123GH6.icf" --semihosting
+#        --entry __iar_program_start --vfe --enable_stack_usage --text_out
+#        locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x3'ffff] { ro };
+define block CSTACK with size = 4K, alignment = 8 { };
+define block HEAP with size = 8K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'7fff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                        0x40
+  .intvec            ro code          0x0    0x40  vector_table_M.o [6]
+                                   - 0x40    0x40
+
+"P1":                                       0xd84
+  .text              ro code         0x40   0x3ec  dio.o [3]
+  .text              ro code        0x42c   0x320  main.o [1]
+  .text              ro code        0x74c    0xd8  uart.o [3]
+  .text              ro code        0x824    0x60  systick.o [3]
+  .text              ro code        0x884    0x34  buzzer.o [2]
+  .text              ro code        0x8b8   0x214  eeprom.o [3]
+  .text              ro code        0xacc    0x74  motor.o [2]
+  .text              ro code        0xb40    0x2a  potentiometer.o [2]
+  .text              ro code        0xb6a    0x2a  copy_init3.o [6]
+  .text              ro code        0xb94    0x18  strcpy.o [6]
+  .text              ro code        0xbac    0x28  strncmp.o [4]
+  .text              ro code        0xbd4   0x118  adc.o [3]
+  .text              ro code        0xcec    0x28  data_init.o [6]
+  .text              ro code        0xd14    0x22  fpinit_M.o [5]
+  .iar.init_table    const          0xd38    0x14  - Linker created -
+  .text              ro code        0xd4c     0x2  vectortrap_M.o [6]
+  .text              ro code        0xd50    0x1e  cmain.o [6]
+  .text              ro code        0xd6e     0x4  low_level_init.o [4]
+  .text              ro code        0xd72     0x4  exit.o [4]
+  .text              ro code        0xd78     0xa  cexit.o [6]
+  .text              ro code        0xd84    0x14  exit.o [7]
+  .text              ro code        0xd98    0x1c  cstartup_M.o [6]
+  .rodata            const          0xdb4     0x8  main.o [1]
+  Initializer bytes  const          0xdbc     0x8  <for P2-1>
+  .rodata            const          0xdc4     0x0  copy_init3.o [6]
+                                  - 0xdc4   0xd84
+
+"P2", part 1 of 2:                            0x8
+  P2-1                        0x2000'0000     0x6  <Init block>
+    .data            inited   0x2000'0000     0x4  main.o [1]
+    .bss             inited   0x2000'0004     0x1  main.o [1]
+    .bss             inited   0x2000'0005     0x1  systick.o [3]
+                            - 0x2000'0006     0x6
+
+"P2", part 2 of 2:                         0x1000
+  CSTACK                      0x2000'0008  0x1000  <Block>
+    CSTACK           uninit   0x2000'0008  0x1000  <Block tail>
+                            - 0x2000'1008  0x1000
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+        0xdc4     0x3'ffff  0x3'f23c
+  0x2000'1008  0x2000'7fff    0x6ff8
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Copy (__iar_copy_init3)
+    1 source range, total size 0x8 (133% of destination):
+                0xdbc   0x8
+    1 destination range, total size 0x6:
+          0x2000'0000   0x6
+
+
+*******************************************************************************
+*** STACK USAGE
+***
+
+  Call Graph Root Category  Max Use  Total Use
+  ------------------------  -------  ---------
+  interrupt                      0          0
+  Program entry                104        104
+
+
+Program entry
+  "__iar_program_start": 0xd99
+
+  Maximum call chain                              104  bytes
+
+    "__iar_program_start"                           0
+    "__cmain"                                       0
+    "main"                                         48
+    "EEPROM_WriteBuffer"                           40
+    "EEPROM_WriteWord"                             16
+    "EEPROM_WaitDone" in eeprom.o [3]               0
+
+interrupt
+  "__default_handler" in vectortrap_M.o [6]: 0xd4d
+
+  Maximum call chain                                0  bytes
+
+    "__default_handler" in vectortrap_M.o [6]       0
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+D:\Embedded System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\APP: [1]
+    main.o                800       13        5
+    -------------------------------------------
+    Total:                800       13        5
+
+D:\Embedded System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\HAL: [2]
+    buzzer.o               52
+    motor.o               116
+    potentiometer.o        42
+    -------------------------------------------
+    Total:                210
+
+D:\Embedded System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\MCAL: [3]
+    adc.o                 280
+    dio.o               1'004
+    eeprom.o              532
+    systick.o              96        1        1
+    uart.o                216
+    -------------------------------------------
+    Total:              2'128        1        1
+
+dl7M_tln.a: [4]
+    exit.o                  4
+    low_level_init.o        4
+    strncmp.o              40
+    -------------------------------------------
+    Total:                 48
+
+m7M_tls.a: [5]
+    fpinit_M.o             34
+    -------------------------------------------
+    Total:                 34
+
+rt7M_tl.a: [6]
+    cexit.o                10
+    cmain.o                30
+    copy_init3.o           42
+    cstartup_M.o           28
+    data_init.o            40
+    strcpy.o               24
+    vector_table_M.o       64
+    vectortrap_M.o          2
+    -------------------------------------------
+    Total:                240
+
+shb_l.a: [7]
+    exit.o                 20
+    -------------------------------------------
+    Total:                 20
+
+    Gaps                    6        2
+    Linker created                  22    4'096
+-----------------------------------------------
+    Grand Total:        3'486       38    4'102
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base         0xd38          --   Gb  - Linker created -
+.iar.init_table$$Limit        0xd4c          --   Gb  - Linker created -
+?main                         0xd51         Code  Gb  cmain.o [6]
+ADC_Init                      0xbd5   0xa2  Code  Gb  adc.o [3]
+ADC_Read                      0xc77   0x36  Code  Gb  adc.o [3]
+Alarm_Routine                 0x449   0x4a  Code  Gb  main.o [1]
+BusFault_Handler              0xd4d         Code  Wk  vectortrap_M.o [6]
+Buzzer_Init                   0x885   0x18  Code  Gb  buzzer.o [2]
+Buzzer_Off                    0x8ab    0xe  Code  Gb  buzzer.o [2]
+Buzzer_On                     0x89d    0xe  Code  Gb  buzzer.o [2]
+CSTACK$$Base            0x2000'0008          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'1008          --   Gb  - Linker created -
+DIO_Init                       0x41  0x2a0  Code  Gb  dio.o [3]
+DIO_WritePin                  0x2e1   0xac  Code  Gb  dio.o [3]
+DebugMon_Handler              0xd4d         Code  Wk  vectortrap_M.o [6]
+DelayMs                       0x853   0x22  Code  Gb  systick.o [3]
+EEPROM_Init                   0x8e5   0x68  Code  Gb  eeprom.o [3]
+EEPROM_ReadBuffer             0xa41   0x8c  Code  Gb  eeprom.o [3]
+EEPROM_ReadWord               0x973   0x24  Code  Gb  eeprom.o [3]
+EEPROM_WaitDone               0x8b9   0x2c  Code  Lc  eeprom.o [3]
+EEPROM_WriteBuffer            0x9b5   0x8c  Code  Gb  eeprom.o [3]
+EEPROM_WriteWord              0x94d   0x26  Code  Gb  eeprom.o [3]
+HardFault_Handler             0xd4d         Code  Wk  vectortrap_M.o [6]
+MemManage_Handler             0xd4d         Code  Wk  vectortrap_M.o [6]
+Motor_Init                    0xacd   0x2c  Code  Gb  motor.o [2]
+Motor_RotateCCW               0xb11   0x18  Code  Gb  motor.o [2]
+Motor_RotateCW                0xaf9   0x18  Code  Gb  motor.o [2]
+Motor_Stop                    0xb29   0x18  Code  Gb  motor.o [2]
+NMI_Handler                   0xd4d         Code  Wk  vectortrap_M.o [6]
+POT_Init                      0xb41    0xa  Code  Gb  potentiometer.o [2]
+POT_ReadMapped                0xb4b   0x20  Code  Gb  potentiometer.o [2]
+PendSV_Handler                0xd4d         Code  Wk  vectortrap_M.o [6]
+Region$$Table$$Base           0xd38          --   Gb  - Linker created -
+Region$$Table$$Limit          0xd4c          --   Gb  - Linker created -
+SVC_Handler                   0xd4d         Code  Wk  vectortrap_M.o [6]
+SysTick_Handler               0xd4d         Code  Wk  vectortrap_M.o [6]
+SysTick_Init                  0x825   0x2e  Code  Gb  systick.o [3]
+UART1_Init                    0x74d   0x84  Code  Gb  uart.o [3]
+UART1_ReceiveChar             0x7e3   0x10  Code  Gb  uart.o [3]
+UART1_SendChar                0x7d1   0x12  Code  Gb  uart.o [3]
+UsageFault_Handler            0xd4d         Code  Wk  vectortrap_M.o [6]
+WaitHMIReady                  0x42d   0x1c  Code  Lc  main.o [1]
+__cmain                       0xd51         Code  Gb  cmain.o [6]
+__exit                        0xd85   0x14  Code  Gb  exit.o [7]
+__iar_copy_init3              0xb6b   0x2a  Code  Gb  copy_init3.o [6]
+__iar_data_init3              0xced   0x28  Code  Gb  data_init.o [6]
+__iar_init_vfp                0xd15         Code  Gb  fpinit_M.o [5]
+__iar_program_start           0xd99         Code  Gb  cstartup_M.o [6]
+__low_level_init              0xd6f    0x4  Code  Gb  low_level_init.o [4]
+__vector_table                  0x0         Data  Gb  vector_table_M.o [6]
+_call_main                    0xd5d         Code  Gb  cmain.o [6]
+_exit                         0xd79         Code  Gb  cexit.o [6]
+exit                          0xd73    0x4  Code  Gb  exit.o [4]
+g_timeout_sec           0x2000'0000    0x4  Data  Gb  main.o [1]
+g_wrong_attempts        0x2000'0004    0x1  Data  Gb  main.o [1]
+interruptMode           0x2000'0005    0x1  Data  Lc  systick.o [3]
+main                          0x493  0x2a8  Code  Gb  main.o [1]
+strcpy                        0xb95         Code  Gb  strcpy.o [6]
+strncmp                       0xbad   0x28  Code  Gb  strncmp.o [4]
+
+
+[1] = D:\Embedded System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\APP
+[2] = D:\Embedded System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\HAL
+[3] = D:\Embedded System\Project Embedded\Tiva C2\Control_ECU\Debug\Obj\MCAL
+[4] = dl7M_tln.a
+[5] = m7M_tls.a
+[6] = rt7M_tl.a
+[7] = shb_l.a
+
+  3'486 bytes of readonly  code memory
+     38 bytes of readonly  data memory
+  4'102 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
